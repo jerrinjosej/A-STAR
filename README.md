@@ -120,8 +120,8 @@ def aStarAlgo(start_node, stop_node):
 <hr>
 <h2>Sample Graph I</h2>
 <hr>
+<img width="1040" height="598" alt="image" src="https://github.com/user-attachments/assets/f0cff984-6bf6-46a5-aacc-8d7dbee7670d" />
 
-![Sample Graph I](sample_graph_1.png)
 
 <hr>
 <h2>Sample Input</h2>
@@ -191,7 +191,8 @@ aStarAlgo('S', 'G')
 <h2>Sample Graph II</h2>
 <hr>
 
-![Sample Graph II](sample_graph_2.png)
+<img width="1040" height="598" alt="image" src="https://github.com/user-attachments/assets/bad802ad-c3a9-4c3a-8d2a-d9ee0e905ded" />
+
 
 
 <hr>
